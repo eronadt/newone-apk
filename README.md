@@ -9,9 +9,9 @@ Repositório público apenas para distribuição do APK do aplicativo **Sertão-
 
 ## Versões
 
-- **v21** (versionName 2.1.0, versionCode 29) — nome do app alterado para **Sertão-Flix**; modal de **Nova versão disponível** (checa a versão no painel e abre o link de download); banner e logo carregados do painel (`Logotipo & Background`) ao abrir o app.
-- **v20** (versionName 2.0.4, versionCode 28) — QR Code de renovação PIX ao expirar, com liberação automática após pagamento.
+- **v22** (versionName 2.2.0, versionCode 30) — reprodução de filmes/séries otimizada (VLC com drop de frames e buffer maior; ExoPlayer com buffer maior) e APK de 92 MB (antes 161 MB; libs nativas comprimidas com `extractNativeLibs=true`).
+- **v21** (versionName 2.1.0, versionCode 29) — nome Sertão-Flix, modal de atualização automática, banner/logo dinâmicos do painel.
+- **v20** (versionName 2.0.4, versionCode 28) — QR Code de renovação PIX ao expirar.
 - **v19** (versionName 2.0.3, versionCode 27) — painel em `https://sertaoflix.xyz/painel/api/`.
-- **v17** (versionName 2.0.1, versionCode 25) — corrige o fechamento do app ao abrir filmes/séries.
 
 > O APK é assinado com a chave Android Debug (`CN=Android Debug`), compatível com as instalações anteriores do app.

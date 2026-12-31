@@ -9,9 +9,10 @@ Repositório público apenas para distribuição do APK do aplicativo **Sertão-
 
 ## Versões
 
-- **v28** (versionName 2.8.0, versionCode 36) — tela de acesso expirado agora busca e exibe o **QR Code PIX real da PushinPay** diretamente no app (em vez do QR de redirecionamento), com plano/valor e liberação automática após o pagamento. Inclui atualização automática em segundo plano da v27.
-- **v27** (versionName 2.7.0, versionCode 35) — atualização automática em segundo plano: ao aparecer o aviso de nova versão, o APK é baixado sozinho em segundo plano (com progresso no diálogo e limite de ~1,3 MB/s para não atrapalhar o vídeo) e o instalador abre automaticamente ao terminar.
-- **v26** (versionName 2.6.0, versionCode 34) — correção das travadas nos canais ao vivo: HLS pelo proxy do painel, reconexão automática e buffer maior.
+- **v29** (versionName 2.9.0, versionCode 37) — catálogo de **filmes (44.709 títulos / 25 categorias)** e **séries (10.088 / 20 categorias)** servido pelo painel (cache atualizado do provedor), corrigindo instalações novas; aba **KIDS** substituída por **DRAMAS** (logo colorido no estilo KIDS) com a categoria **DORAMAS** (306 séries); evita aviso de atualização para versão mais antiga.
+- **v28** (versionName 2.8.0, versionCode 36) — tela de acesso expirado exibe o QR Code PIX real da PushinPay e libera automaticamente após o pagamento.
+- **v27** (versionName 2.7.0, versionCode 35) — atualização automática em segundo plano.
+- **v26** (versionName 2.6.0, versionCode 34) — correção das travadas nos canais ao vivo (HLS pelo painel, reconexão automática e buffer maior).
 - **v25** (versionName 2.5.0, versionCode 33) — compatibilidade com o provedor `poupalauncher.alwaysdata.net`.
 - **v24** (versionName 2.4.0, versionCode 32) — aba JOGOS restaurada e buffer do preview da TV ajustado.
 - **v23** (versionName 2.3.0, versionCode 31) — removido módulo de jogos retrô.

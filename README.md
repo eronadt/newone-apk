@@ -9,7 +9,7 @@ Repositório público apenas para distribuição do APK do aplicativo **Sertão-
 
 ## Versões
 
-- **v26** (versionName 2.6.0, versionCode 34) — correção das travadas nos canais ao vivo: reprodução em HLS (`.m3u8`) para os canais compatíveis no lineup curado, reconexão automática ao fim/erro do stream (fullscreen e preview) e buffer de rebuffer maior (5s). Lineup sem SD (1.860 canais).
+- **v27** (versionName 2.6.0, versionCode 34) — correção das travadas nos canais ao vivo: reprodução em HLS (`.m3u8`) para os canais compatíveis no lineup curado, reconexão automática ao fim/erro do stream (fullscreen e preview) e buffer de rebuffer maior (5s). Lineup sem SD (1.860 canais).
 - **v25** (versionName 2.5.0, versionCode 33) — compatibilidade com o provedor `poupalauncher.alwaysdata.net`: início não trava mais quando `get_vod_streams` sem categoria retorna 500 (filmes ficam para a próxima etapa). Lineup ao vivo curada sem SD (1.860 canais). APK ~87 MB.
 - **v24** (versionName 2.4.0, versionCode 32) — aba JOGOS restaurada e buffer do preview da TV ajustado.
 - **v23** (versionName 2.3.0, versionCode 31) — removido módulo de jogos retrô.

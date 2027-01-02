@@ -9,6 +9,7 @@ Repositório público apenas para distribuição do APK do aplicativo **Sertão-
 
 ## Versões
 
+- **v31** (versionName 3.1.0, versionCode 39) — aba **DRAMAS** sem desenhos/capas de KIDS/ANIMES: quadros “Todos” e “Mais” com fundo limpo do tema e desenho do Naruto removido da tela de conteúdo de DRAMAS; aba **ANIMES** mantida intacta (680 séries).
 - **v30** (versionName 3.0.0, versionCode 38) — aba **DRAMAS** agora fica ao lado da aba **TV**; aviso de atualização mais limpo (versão atual, nova versão e melhorias do sistema) que minimiza para um modal no canto inferior mostrando a versão e a porcentagem do download; tela “Atualizar Versão” das configurações usa o mesmo fluxo.
 - **v29** (versionName 2.9.0, versionCode 37) — catálogo de **filmes (44.709 títulos / 25 categorias)** e **séries (10.088 / 20 categorias)** servido pelo painel (cache atualizado do provedor), corrigindo instalações novas; aba **KIDS** substituída por **DRAMAS** (logo colorido no estilo KIDS) com a categoria **DORAMAS** (306 séries); evita aviso de atualização para versão mais antiga.
 - **v28** (versionName 2.8.0, versionCode 36) — tela de acesso expirado exibe o QR Code PIX real da PushinPay e libera automaticamente após o pagamento.

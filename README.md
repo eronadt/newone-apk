@@ -9,6 +9,7 @@ Repositório público apenas para distribuição do APK do aplicativo **Sertão-
 
 ## Versões
 
+- **v35** (versionName 3.5.0, versionCode 43) — reforço de segurança: detalhes/episódios da DramaAPI exigem credenciais válidas do painel, tokens de episódio assinados (HMAC) e logs de autenticação sem dados sensíveis; junto com a proteção do `mac_search.php` e HTTPS forçado no painel.
 - **v34** (versionName 3.4.0, versionCode 42) — modal de atualização mais limpo: mostra apenas versão atual, nova versão e “Melhorias do sistema”, sem a lista detalhada de itens.
 - **v33** (versionName 3.3.0, versionCode 41) — tela “Acesso do dispositivo” menor e centralizada, sem a opção “Ler QrCode” (QR Code não utilizado); demais telas iguais à v32.
 - **v32** (versionName 3.2.0, versionCode 40) — aba **DRAMAS** agora usa a **DramaAPI** com **10.341 doramas em português** (ReelShort, MoboReels, DramaBox, NetShort, ShortMax, GoodShort, HappyShort, JoyReels e BonusTV), com capas, sinopses e episódios; filme, séries e ANIMES do provedor mantidos.

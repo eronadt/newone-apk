@@ -9,6 +9,7 @@ Repositório público apenas para distribuição do APK do aplicativo **Sertão-
 
 ## Versões
 
+- **v34** (versionName 3.4.0, versionCode 42) — modal de atualização mais limpo: mostra apenas versão atual, nova versão e “Melhorias do sistema”, sem a lista detalhada de itens.
 - **v33** (versionName 3.3.0, versionCode 41) — tela “Acesso do dispositivo” menor e centralizada, sem a opção “Ler QrCode” (QR Code não utilizado); demais telas iguais à v32.
 - **v32** (versionName 3.2.0, versionCode 40) — aba **DRAMAS** agora usa a **DramaAPI** com **10.341 doramas em português** (ReelShort, MoboReels, DramaBox, NetShort, ShortMax, GoodShort, HappyShort, JoyReels e BonusTV), com capas, sinopses e episódios; filme, séries e ANIMES do provedor mantidos.
 - **v31** (versionName 3.1.0, versionCode 39) — aba **DRAMAS** sem desenhos/capas de KIDS/ANIMES: quadros “Todos” e “Mais” com fundo limpo do tema e desenho do Naruto removido da tela de conteúdo de DRAMAS; aba **ANIMES** mantida intacta (680 séries).
